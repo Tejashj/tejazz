@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="My personal portfolio website">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="#about" class="logo">Portfolio<span>.</span></a>
+
+        <nav class="nav-links">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#hobbies">Hobbies</a>
+        </nav>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    </header>
+
+    <main>
+        <section class="hero section" id="about">
+            <div class="hero-content">
+                <span class="branch-badge" id="branch"></span>
+                <p class="greeting">HELLO, WORLD! 👋</p>
+                <h1>I'm <span id="name"></span></h1>
+                <p class="bio" id="bio"></p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn primary-btn">Explore Projects ↗</a>
+                    <a href="#hobbies" class="btn secondary-btn">My Interests</a>
+                </div>
+            </div>
+
+            <div class="hero-decoration">
+                <div class="decoration-circle"><span>💻</span></div>
+                <div class="floating-tag tag-one">Creative Thinker</div>
+                <div class="floating-tag tag-two">Always Learning</div>
+            </div>
+        </section>
+
+        <section class="section" id="skills">
+            <div class="section-heading">
+                <p class="section-label">WHAT I WORK WITH</p>
+                <h2>Skills & <span>Tools</span></h2>
+                <p>Technologies and tools I use to build things.</p>
+            </div>
+            <div class="skills-container" id="skillsContainer"></div>
+        </section>
+
+        <section class="section" id="projects">
+            <div class="section-heading">
+                <p class="section-label">MY WORK</p>
+                <h2>Featured <span>Projects</span></h2>
+                <p>A few things I've built and experimented with.</p>
+            </div>
+            <div class="projects-container" id="projectsContainer"></div>
+        </section>
+
+        <section class="section" id="hobbies">
+            <div class="section-heading">
+                <p class="section-label">BEYOND THE SCREEN</p>
+                <h2>Hobbies & <span>Interests</span></h2>
+                <p>Things I enjoy doing in my free time.</p>
+            </div>
+
+            <div class="hobbies-container" id="hobbiesContainer"></div>
+
+            <div class="add-hobby-box">
+                <h3>Add a new interest</h3>
+                <p>Type an emoji and hobby name to add your own card.</p>
+
+                <div class="add-hobby-form">
+                    <input type="text" id="hobbyInput"
+                        placeholder="Example: 🎸 Guitar"
+                        aria-label="Enter a hobby">
+                    <button class="btn primary-btn" id="addHobbyBtn">+ Add Hobby</button>
+                </div>
+                <p class="input-message" id="inputMessage"></p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <a href="#about" class="logo">Portfolio<span>.</span></a>
+        <p>Designed & built with ❤️ by <strong id="footerName"></strong></p>
+
+        <div class="social-links">
+            <a id="githubLink" href="#" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a id="linkedinLink" href="#" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        </div>
+
+        <p class="copyright">© <span id="year"></span> All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
